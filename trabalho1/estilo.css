@@ -1,0 +1,117 @@
+html{
+    font-size: 62.5%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #111;
+}
+
+.cabecalho {
+    display: flex; /*coloca elementos lado a lado*/
+    justify-content: space-between; /* empurra o nome e o menu para a esquerda e o login para a direita*/
+    align-items: center; /*alinha tudo verticalmente no meio*/
+    padding: 25px 80px; /*cima e baixo = 25px e lados= 80px */
+}
+
+.esquerda-menu {
+    display: flex; /* elementos lado a lado*/
+    align-items: center;
+}
+
+.nome {
+    font-size: 2.4em;
+    font-weight: bold;
+    margin-right: 2em;
+}
+
+.menu a {
+    margin-right: 2.5em;
+    text-decoration: none; /*deixa sem sublinhados nos links*/
+    color: #686868;
+    font-size: 1.4em;
+}
+
+.menu a span {
+    font-size: 1em;
+    margin-left: 0.5em;
+}
+
+.login {
+    display: flex; /* elementos lado a lado*/
+    align-items: center;
+}
+
+.login a {
+    text-decoration: none;
+    color: #686868;
+    font-size: 1.4em;
+    margin-right: 2em;
+}
+
+.login button {
+    padding: 0.8em 1.8em;
+    border: 1px solid #686868;
+    background: transparent;
+    border-radius: 12px;
+    cursor: pointer; /*vira maozinha*/
+} 
+
+.principal {
+    display: flex; /*texto e imagem lado a lado*/
+    align-items: flex-start; /*alinha tudo no topo*/
+    justify-content: space-between;
+    padding-top: 6em;
+    padding-bottom: 6em;
+    padding-left: 17em; /* alinhamento com o menu */
+    padding-right: 8em;
+    min-height: 60vh;
+}
+
+.texto {
+    width: 40%;
+    display: flex;
+    flex-direction: column; /*organiza tudo em colunas*/
+    justify-content: space-between;
+    height: 500px;
+}
+
+.texto h1 {
+    font-size: 6em;
+    font-weight: bold;
+}
+
+.texto p {
+    color: #686868;
+    font-size: 2em;
+}
+
+.btn {
+    background: black;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 12px;
+    cursor: pointer;
+    width: fit-content; /* ajusta o tamanho de um elemento automaticamente*/
+}
+
+.logos {
+    margin-top: 5em; /*espaço acima das logos*/
+}
+
+.logos img { /*tamanho e transparencia*/
+    width: 50em;
+}
+
+.imagem {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.imagem img {
+    width: 45em;
+    max-width: 50em;
+}
